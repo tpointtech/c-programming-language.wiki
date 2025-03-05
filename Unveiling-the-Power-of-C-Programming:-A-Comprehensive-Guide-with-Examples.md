@@ -1,6 +1,6 @@
 C programming is often hailed as the backbone of modern computing, laying the foundation for countless software applications, operating systems, and embedded systems. Whether you're a seasoned programmer or just embarking on your coding journey, understanding C can open doors to a world of possibilities. 
 
-In this blog post, we'll explore the [basics of C programming](https://www.javatpoint.com/c-programming-language-tutorial), delve into its key concepts, and provide illustrative examples to demonstrate its versatility and power.
+In this blog post, we'll explore the [basics of C programming](https://www.tpointtech.com/c-programming-language-tutorial), delve into its key concepts, and provide illustrative examples to demonstrate its versatility and power.
 
 ### Why Learn C Programming?
 
